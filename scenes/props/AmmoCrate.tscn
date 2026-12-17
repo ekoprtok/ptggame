@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bsewdt8gk7ixe"]
+
+[ext_resource type="Script" uid="uid://bwxsd2vygvoh0" path="res://scripts/3d/PropTinter.gd" id="1_ywdpr"]
+[ext_resource type="PackedScene" uid="uid://cg27d7o8o2jfa" path="res://assets/models/props/Crate.glb" id="2_5p24q"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_udvjy"]
+size = Vector3(0.84, 0.84, 0.84)
+
+[node name="AmmoCrate" type="Node3D" unique_id=1905943806]
+script = ExtResource("1_ywdpr")
+tint_color = Color(0.34, 0.38, 0.22, 1)
+tint_strength = 0.55
+
+[node name="Model" parent="." unique_id=2130384980 instance=ExtResource("2_5p24q")]
+transform = Transform3D(5.2, 0, 0, 0, 5.2, 0, 0, 0, 5.2, 0, 0, 0)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=779285629]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=902595910]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.42, 0)
+shape = SubResource("BoxShape3D_udvjy")

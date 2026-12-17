@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://dgdgx78rg8xd1"]
+
+[ext_resource type="Script" uid="uid://bwxsd2vygvoh0" path="res://scripts/3d/PropTinter.gd" id="1_6eknn"]
+[ext_resource type="PackedScene" uid="uid://df6ctfordg1n0" path="res://assets/models/props/Fence.glb" id="2_2cmoh"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7yejx"]
+size = Vector3(2.55, 1.1, 0.65)
+
+[node name="BarbedFence" type="Node3D" unique_id=1263457975]
+script = ExtResource("1_6eknn")
+tint_color = Color(0.35, 0.33, 0.32, 1)
+tint_strength = 0.8
+
+[node name="FenceA" parent="." unique_id=820797237 instance=ExtResource("2_2cmoh")]
+transform = Transform3D(3.2, 0, 0, 0, 3.043381, -0.9888544, 0, 0.9888544, 3.043381, 0, 0, 0)
+
+[node name="FenceB" parent="." unique_id=261658595 instance=ExtResource("2_2cmoh")]
+transform = Transform3D(3.2, 0, 0, 0, 3.043381, 0.9888544, 0, -0.9888544, 3.043381, 0, 0, 0)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=325443372]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=121035739]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.55, 0)
+shape = SubResource("BoxShape3D_7yejx")

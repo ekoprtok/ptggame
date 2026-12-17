@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://e5h6yw7wnxq6"]
+
+[ext_resource type="Script" uid="uid://bwxsd2vygvoh0" path="res://scripts/3d/PropTinter.gd" id="1_swidg"]
+[ext_resource type="PackedScene" uid="uid://bac6875hagwrq" path="res://assets/models/props/Bags.glb" id="2_rqyiw"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_swidg"]
+size = Vector3(1.75, 1, 1.45)
+
+[node name="SandbagWall" type="Node3D" unique_id=654588795]
+script = ExtResource("1_swidg")
+tint_color = Color(0.46, 0.42, 0.28, 1)
+tint_strength = 0.75
+
+[node name="BagsBottom" parent="." unique_id=1676637300 instance=ExtResource("2_rqyiw")]
+transform = Transform3D(6.2, 0, 0, 0, 5.4, 0, 0, 0, 6.2, 0, 0, 0)
+
+[node name="BagsTop" parent="." unique_id=720574664 instance=ExtResource("2_rqyiw")]
+transform = Transform3D(-5.60237, 0, 1.501151, 0, 5.2, 0, -1.501151, 0, -5.60237, 0.06, 0.42, 0)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1895883897]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=2031438871]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+shape = SubResource("BoxShape3D_swidg")

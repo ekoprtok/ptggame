@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://csanxw2r2tx7a"]
+
+[ext_resource type="Script" uid="uid://bwxsd2vygvoh0" path="res://scripts/3d/PropTinter.gd" id="1_mj3cm"]
+[ext_resource type="PackedScene" uid="uid://cftna745r5y8n" path="res://assets/models/vehicles/Tank.glb" id="2_vi0o7"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0a6t8"]
+size = Vector3(6.2, 2.7, 4)
+
+[node name="MilitaryTank" type="Node3D" unique_id=319107333]
+script = ExtResource("1_mj3cm")
+tint_color = Color(0.3, 0.35, 0.22, 1)
+tint_strength = 0.55
+
+[node name="Model" parent="." unique_id=1671459241 instance=ExtResource("2_vi0o7")]
+transform = Transform3D(0.36, 0, 0, 0, 0.36, 0, 0, 0, 0.36, 0, 0, 0)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1852454846]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1240870103]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2, 1.35, 0)
+shape = SubResource("BoxShape3D_0a6t8")

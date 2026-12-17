@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://b85l6yspr5yjy"]
+
+[ext_resource type="Script" uid="uid://bwxsd2vygvoh0" path="res://scripts/3d/PropTinter.gd" id="1_3wm0v"]
+[ext_resource type="PackedScene" uid="uid://bra358jg6apal" path="res://assets/models/props/WallBricks.glb" id="2_ohf3x"]
+[ext_resource type="PackedScene" uid="uid://dms4u8q7kt5vx" path="res://assets/models/nature/Rock_2.glb" id="3_1i46j"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1wb16"]
+size = Vector3(3.7, 3.2, 1.25)
+
+[node name="RuinedWall" type="Node3D" unique_id=1401684661]
+script = ExtResource("1_3wm0v")
+tint_color = Color(0.28, 0.27, 0.25, 1)
+tint_strength = 0.72
+
+[node name="WallModel" parent="." unique_id=634231157 instance=ExtResource("2_ohf3x")]
+transform = Transform3D(2.4, 0, 0, 0, 2.1, 0, 0, 0, 2.4, 0, 0, 0)
+
+[node name="RubbleA" parent="." unique_id=1900301609 instance=ExtResource("3_1i46j")]
+transform = Transform3D(1.4, 0, 0, 0, 0.9, 0, 0, 0, 1.3, 1.4, -0.1, 0.45)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=327563729]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=111507705]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 0)
+shape = SubResource("BoxShape3D_1wb16")

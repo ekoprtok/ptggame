@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://b0n6k1hwahin2"]
+
+[ext_resource type="Script" uid="uid://bwxsd2vygvoh0" path="res://scripts/3d/PropTinter.gd" id="1_h3lfr"]
+[ext_resource type="PackedScene" uid="uid://dg0ll7jv0y1o5" path="res://assets/models/props/Barrel.glb" id="2_l8wmj"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_0440q"]
+height = 1.05
+radius = 0.42
+
+[node name="FuelBarrel" type="Node3D" unique_id=615295995]
+script = ExtResource("1_h3lfr")
+tint_color = Color(0.3, 0.32, 0.24, 1)
+tint_strength = 0.65
+
+[node name="Model" parent="." unique_id=406528431 instance=ExtResource("2_l8wmj")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 0, 0)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1396387953]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=2086540663]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.52, 0)
+shape = SubResource("CylinderShape3D_0440q")

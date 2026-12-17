@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dcwx6v5urp0jx"]
+
+[ext_resource type="PackedScene" uid="uid://dm4vp4i80rnpu" path="res://assets/models/nature/PineTree_2.glb" id="1_l5d1d"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_du6pu"]
+height = 4.0
+radius = 0.45
+
+[node name="PineTree2" type="Node3D" unique_id=568699538]
+
+[node name="Model" parent="." unique_id=274018282 instance=ExtResource("1_l5d1d")]
+transform = Transform3D(2.8, 0, 0, 0, 2.8, 0, 0, 0, 2.8, 0, 0, 0)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=163502208]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1332575221]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+shape = SubResource("CylinderShape3D_du6pu")

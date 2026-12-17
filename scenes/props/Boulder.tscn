@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://dmb4rpyrrgqyb"]
+
+[ext_resource type="PackedScene" uid="uid://b28m64h4xeieo" path="res://assets/models/nature/Rock_1.glb" id="1_48urd"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_1tk2x"]
+radius = 0.8
+
+[node name="Boulder" type="Node3D" unique_id=1437474033]
+
+[node name="Model" parent="." unique_id=1383647033 instance=ExtResource("1_48urd")]
+transform = Transform3D(2.6, 0, 0, 0, 2.2, 0, 0, 0, 2.6, 0, 0, 0)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=611451056]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1481328664]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, 0)
+shape = SubResource("SphereShape3D_1tk2x")

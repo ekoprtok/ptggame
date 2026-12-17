@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/weapons/Sniper_Bolt.glb" id="1_mesh"]
+
+[node name="WeaponSniper" type="Node3D"]
+
+[node name="Model" parent="." instance=ExtResource("1_mesh")]
+transform = Transform3D(0, 0, -0.13, 0, 0.13, 0, 0.13, 0, 0, -0.08, 0.02, 0)

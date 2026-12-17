@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bwu7x51ugrnv4"]
+
+[ext_resource type="PackedScene" uid="uid://bh20mesxyci4n" path="res://assets/models/nature/CommonTree_1.glb" id="1_gdi00"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_7ahrg"]
+height = 3.8
+
+[node name="CommonTree1" type="Node3D" unique_id=1610775745]
+
+[node name="Model" parent="." unique_id=733171807 instance=ExtResource("1_gdi00")]
+transform = Transform3D(2.7, 0, 0, 0, 2.7, 0, 0, 0, 2.7, 0, 0, 0)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=256605110]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1575399414]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+shape = SubResource("CylinderShape3D_7ahrg")
